@@ -1,0 +1,14 @@
+2025-04-27 14:58:09 - Thực hiện lệnh sao lưu: "C:/xampp/mysql/bin/mysqldump" --opt -h localhost -u root quanlynhanvien > "C:\xampp\htdocs\quanlynhanvien\pages/../backups/backup_2025-04-27_145809.sql"
+2025-04-27 14:58:09 - Sao lưu thành công: C:\xampp\htdocs\quanlynhanvien\pages/../backups/backup_2025-04-27_145809.sql - Kích thước: 0.02 MB
+2025-05-01 02:33:10 - Thực hiện lệnh sao lưu: "C:/xampp/mysql/bin/mysqldump" --opt -h localhost -u root quanlynhanvien > "C:\xampp\htdocs\quanlynhanvien\pages/../backups/backup_2025-05-01_023310.sql"
+2025-05-01 02:33:10 - Sao lưu thành công: C:\xampp\htdocs\quanlynhanvien\pages/../backups/backup_2025-05-01_023310.sql - Kích thước: 0.02 MB
+2025-05-18 10:02:56 - Thực hiện lệnh sao lưu: "C:/xampp/mysql/bin/mysqldump" --opt -h localhost -u root quanlynhanvien > "C:\xampp\htdocs\quanlynhanvien\pages/../backups/backup_2025-05-18_100256.sql"
+2025-05-18 10:02:56 - Sao lưu thành công: C:\xampp\htdocs\quanlynhanvien\pages/../backups/backup_2025-05-18_100256.sql - Kích thước: 0.03 MB
+2025-05-27 10:25:36 - Thực hiện lệnh sao lưu: "C:/xampp/mysql/bin/mysqldump" --opt -h localhost -u root quanlynhanvien > "C:\xampp\htdocs\quanlynhanvien\pages/../backups/backup_2025-05-27_102536.sql"
+2025-05-27 10:25:36 - Sao lưu thành công: C:\xampp\htdocs\quanlynhanvien\pages/../backups/backup_2025-05-27_102536.sql - Kích thước: 0.03 MB
+2025-05-27 10:25:46 - Thực hiện lệnh sao lưu: "C:/xampp/mysql/bin/mysqldump" --opt -h localhost -u root quanlynhanvien > "C:\xampp\htdocs\quanlynhanvien\pages/../backups/backup_2025-05-27_102546.sql"
+2025-05-27 10:25:46 - Sao lưu thành công: C:\xampp\htdocs\quanlynhanvien\pages/../backups/backup_2025-05-27_102546.sql - Kích thước: 0.03 MB
+2025-05-27 23:00:00 - Thực hiện lệnh sao lưu: "C:/xampp/mysql/bin/mysqldump" --opt -h localhost -u root quanlynhanvien > "C:\xampp\htdocs\quanlynhanvien\pages/../backups/backup_2025-05-27_230000.sql"
+2025-05-27 23:00:01 - Sao lưu thành công: C:\xampp\htdocs\quanlynhanvien\pages/../backups/backup_2025-05-27_230000.sql - Kích thước: 0.03 MB
+2025-05-28 23:00:01 - Thực hiện lệnh sao lưu: "C:/xampp/mysql/bin/mysqldump" --opt -h localhost -u root quanlynhanvien > "C:\xampp\htdocs\quanlynhanvien\pages/../backups/backup_2025-05-28_230001.sql"
+2025-05-28 23:00:02 - Sao lưu thành công: C:\xampp\htdocs\quanlynhanvien\pages/../backups/backup_2025-05-28_230001.sql - Kích thước: 0.05 MB
